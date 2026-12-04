@@ -168,6 +168,8 @@ PROPER_NOUNS = [
     "River Noumenon",
     "Bloody Barrows",
     "Ailddinas",
+    "Disgleiried",
+    "The Wellspring",
 
     # Shops
     "Death's Exchange",
@@ -221,6 +223,7 @@ PROPER_NOUNS = [
     "Kuldra's Saga",
     "Beyond the Grave",
     "The Collector Calling",
+    "The Rug Pull",
 
     # Dates
     "First Age",
@@ -294,6 +297,8 @@ PROPER_NOUNS = [
     "Rasmodel", # sometimes plural (Rasmodel family / Rasmodels)
     "Demon's Share",
     "Dragon Riders",
+    "Killer Gentoo Penguin",
+    [r"\bKGP\b", "KGP"],
 
     # TzHaar creatures, for some reason: https://dragonwilds.runescape.wiki/w/KotHaar
     "TzHaar",
@@ -469,6 +474,8 @@ PROPER_NOUNS = [
     "Manathep",
     "Shangruuh - Alcarrid Envoy",
     "Shangruuh",
+    "Taliesin - The Fisher",
+    "Taliesin",
     "Valas - The Blacksmith",
     "Valas",
     "Muncher",
@@ -486,12 +493,12 @@ PROPER_NOUNS = [
     "Rat Master Skrexis",
     "Edna",
     "KotHaar-Hok-Zi",
+    "Reforged Zi",
+    [r"\bZi\b", "Zi"],
     "Doctor Fenkenstrain",
     "Eleanor Scathe",
     "Blightscale",
     "Ulgo",
-    "Reforged Zi",
-    [r"\bZi\b", "Zi"],
     "Brassica Prime",
     "Captain Rainer",
     "Commander Zilyana",
@@ -567,6 +574,11 @@ PROPER_NOUNS = [
     "Putrillus",
     "Lougrim",
     "Nos Prince Brothers",
+    "The Radiant",
+    "Elowyn",
+    "Morwyn",
+    "Ceridwen",
+    "The Dweller",
 
     # Emotes
     "Grab Attention",
@@ -620,6 +632,7 @@ PROPER_NOUNS = [
     "Mod MiR",
     "Mod North",
     "Mod Mors",
+    "Mod Glae",
     # Plus others not in category:
     "Jagex",
     "RuneScape",
@@ -628,8 +641,6 @@ PROPER_NOUNS = [
     "Andrew Dodds",
     "Mod Gifted",
     "RuneFest",
-    "Alpha Test",
-    "Alpha Challenge Cape DLC",
     "Eye on Ashenfall",
 
     # Special attacks: TODO
@@ -791,6 +802,7 @@ PROPER_NOUNS = [
     "Melee Weapon Special Actions",
     "Weapon Expertise",
     "Adaptability",
+    "Death From Above!",
     # Magic: https://dragonwilds.runescape.wiki/w/Template:Magic?action=edit
     "Secondary Attacks",
     # "Water Magic",
@@ -960,6 +972,7 @@ PROPER_NOUNS = [
     "Hall of Heroes",
     "The Story So Far",
     "Cthonian Contracts - Tying Evil Up In Knots",
+    "KotHaar Numbering For Dummies",
 
     # Music tracks: https://dragonwilds.runescape.wiki/w/Category:Music_tracks
     "A Wild World To Tame",
@@ -1007,6 +1020,7 @@ PROPER_NOUNS = [
     "Cairn Toul",
     "Explore Dowdun Reach",
     "Magic Carpet (music)",
+    "Brynmoor Exploration",
 
     # Achievements: https://dragonwilds.runescape.wiki/w/Steam_Achievements?action=edit
     "Steam achievement",
@@ -1074,16 +1088,19 @@ PROPER_NOUNS = [
     "Macintosh",
     "Linux",
     "Creative Mode",
+    "Alpha Test",
+    "Alpha Challenge Cape DLC",
     "Deluxe Edition",
+    "Timeless Treasures",
 
     # Acronyms
     [r"\bAoE\b", "AoE"],
+    [r"\bDLC\b", "DLC"],
+    [r"\bHP\b", "HP"],
     [r"\bNPC\b", "NPC"],
     [r"\bNPCs\b", "NPCs"],
-    [r"\bPvP\b", "PvP"],
-    [r"\bDLC\b", "DLC"],
     [r"\bN/A\b", "N/A"],
-    [r"\bHP\b", "HP"],
+    [r"\bPvP\b", "PvP"],
     [r"\bSFX\b", "SFX"],
     [r"\bUI\b", "UI"],
     [r"\bXP\b", "XP"],
