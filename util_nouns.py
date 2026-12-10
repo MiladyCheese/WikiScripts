@@ -170,6 +170,11 @@ PROPER_NOUNS = [
     "Ailddinas",
     "Disgleiried",
     "The Wellspring",
+    "Fynedfa",
+    "Manafem Kara",
+    "Uzzer Kara",
+    "Alcarrid",
+    "Al Kharid",
 
     # Shops
     "Death's Exchange",
@@ -224,6 +229,12 @@ PROPER_NOUNS = [
     "Beyond the Grave",
     "The Collector Calling",
     "The Rug Pull",
+    "Know It In Your Bones",
+    "Saradomin's Grace",
+    "A Reel Downer",
+    "Restoring Balance",
+    "Roving Elves",
+    "True Devotee",
 
     # Dates
     "First Age",
@@ -275,6 +286,7 @@ PROPER_NOUNS = [
     "Zamorak",
     "Icthlarin",
     "Icthlarian",
+    "Zaros",
 
     # Group/tribe/order names
     # (not races: dragonkin, garou, goblin, kalphite all lowercase)
@@ -299,6 +311,10 @@ PROPER_NOUNS = [
     "Dragon Riders",
     "Killer Gentoo Penguin",
     [r"\bKGP\b", "KGP"],
+    [r"\bNos\b", "Nos"],
+    "Nos Prince Brothers",
+    "Nos Clan",
+    "Sleepers",
 
     # TzHaar creatures, for some reason: https://dragonwilds.runescape.wiki/w/KotHaar
     "TzHaar",
@@ -452,6 +468,8 @@ PROPER_NOUNS = [
     "Ancamairon"
     "Beartach - The Merchant",
     "Beartach",
+    "Bothar - Outpost Leader",
+    "Bothar",
     "Brialka - The Historian Councillor",
     "Brialka",
     "Chirot - The Broker Councillor",
@@ -472,6 +490,8 @@ PROPER_NOUNS = [
     "Lehran",
     "Manathep - The Bereaved",
     "Manathep",
+    "Saer - Elven Crafter",
+    "Saer",
     "Shangruuh - Alcarrid Envoy",
     "Shangruuh",
     "Taliesin - The Fisher",
@@ -573,7 +593,6 @@ PROPER_NOUNS = [
     "Mucher",
     "Putrillus",
     "Lougrim",
-    "Nos Prince Brothers",
     "The Radiant",
     "Elowyn",
     "Morwyn",
@@ -996,6 +1015,7 @@ PROPER_NOUNS = [
     "Goblin Camp (Combat)",
     "Goblin Camp (Explore)",
     # Not "Harmony", too generic
+    "Harmony (Umbral Sands)",
     "Heroic Anticipation",
     "Into The Wilds (Main Theme)",
     "Into The Wilds",
@@ -1021,6 +1041,9 @@ PROPER_NOUNS = [
     "Explore Dowdun Reach",
     "Magic Carpet (music)",
     "Brynmoor Exploration",
+    "Sandstorm Explore",
+    "Autumn Voyage",
+    "Book of Spells",
 
     # Achievements: https://dragonwilds.runescape.wiki/w/Steam_Achievements?action=edit
     "Steam achievement",
