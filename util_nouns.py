@@ -141,6 +141,7 @@ PROPER_NOUNS = [
     "Alcarrid",
     "Dunes of Uzzer",
     "Manafem Plains",
+    "Manafem",
     "The Burning Spire",
     # More places
     "Gielinor",
@@ -465,7 +466,7 @@ PROPER_NOUNS = [
     "Alabrais",
     "Moon Sprite Shaman - Anamcara",
     "Anamcara",
-    "Ancamairon - Alcarrid Elder"
+    "Ancamairon - Alcarrid Elder" # For some reason keeps getting lowercased to "elder"
     "Ancamairon"
     "Beartach - The Merchant",
     "Beartach",
@@ -568,6 +569,8 @@ PROPER_NOUNS = [
     "Nolan Scathe",
     "Elvarg",
     "Winston Henning",
+    "Abigail Potterington",
+    "Potterington",
     "Skrexis",
     "Otho",
     "Olga Skulltaker",
@@ -834,7 +837,6 @@ PROPER_NOUNS = [
     "Arcane Expertise",
     "Runic Refund",
     "Afterimage",
-    "Magical Focus",
     "Greater Confuse",
     # Ranged: https://dragonwilds.runescape.wiki/w/Template:Ranged?action=edit
     "Quick Action",
