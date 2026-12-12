@@ -175,6 +175,7 @@ PROPER_NOUNS = [
     "Uzzer Kara",
     "Alcarrid",
     "Al Kharid",
+    "Dark Altar",
 
     # Shops
     "Death's Exchange",
@@ -685,6 +686,8 @@ PROPER_NOUNS = [
     "Axtral Projection",
     "Splinter",
     "Bark To Bones",
+    "Bark to Bones Upgrade",
+    "Retrieve Gravestone",
     "Superheat",
     "Magical Mending",
     "Eye of Oculus",
@@ -754,6 +757,7 @@ PROPER_NOUNS = [
     "Focused Farming",
     "Focused Fishing",
     "Focused Agility",
+    "Focused Prayer",
     "Lumberjack",
     "Quarrymaster",
     # Not "Stamina Potion" which is more common as an item
@@ -769,6 +773,7 @@ PROPER_NOUNS = [
     "Focused Farming II",
     "Focused Fishing II",
     "Focused Agility II",
+    "Focused Prayer II",
     "Lumberjack II",
     "Quarrymaster II",
     # Construction: https://dragonwilds.runescape.wiki/w/Template:Construction?action=edit
@@ -871,6 +876,10 @@ PROPER_NOUNS = [
     "Teamonger",
     # Woodcutting: https://dragonwilds.runescape.wiki/w/Template:Woodcutting?action=edit
     "Chop Thorny Vines",
+    # Prayer upgrades
+    "Basic Reanimation",
+    "Adept Reanimation",
+    "Master Reanimation",
     # Other
     "Burning Endurance",
     "Ferocious Furnace",
@@ -896,6 +905,19 @@ PROPER_NOUNS = [
     "Barge",
     "Block Breaker",
     "Lacerate",
+
+    # Prayers
+    "Burst of Power",
+    "Endurance",
+    "Opportunist",
+    "Pious Resistance",
+    "Vigor",
+    "Protect from Harm",
+    "Pacifism",
+    "Divine Rage",
+    "Saradomin's Zeal",
+    "Guthix's Radiance",
+    "Zamorak's Wrath",
 
     # Status effects: https://dragonwilds.runescape.wiki/w/Template:Statuses?action=edit
     # Many of these are also used in sentences like "withered" so should not be caps.
