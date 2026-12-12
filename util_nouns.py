@@ -9,7 +9,9 @@ p = inflect.engine()
 # https://discord.com/channels/1356178382106132570/1356180539522023498/1535338364667043840
 
 # Note when creating a list of articles (NEW):
-    # Remove some pages for sanity:
+    # Include redirect pages
+
+    # Optionally remove some pages for sanity:
         # */Sound effects
         # */* Transcript
         # DW:*
@@ -17,8 +19,10 @@ p = inflect.engine()
         # All 365 calendar dates ("1 January" etc)
         # Non-english e.g. 玻璃
 
-        # As of 2026-08-09, there are 4873 actual articles to match on DW
-        # after removing above + removing case duplicates.
+        # As of 2026-08-09, there are 4873 unique page names to match on DW
+        # after removing optional above (and removing duplicates, of course).
+
+        # As of 2026-12-12, there are 6999 unique page names, including optional.
 
     # Add any other non-article phrases you want to decapitalise, such as "Ingredients"
 
