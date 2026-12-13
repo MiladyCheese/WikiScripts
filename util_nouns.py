@@ -37,14 +37,14 @@ PROPER_NOUNS = [
     [r"\bCooking(?! range| pot| potion)\b", "Cooking"],
     [r"(?<!tree )\bFarming(?! plot| tool)\b", "Farming"],
     [r"(?<!net )(?<!rod )\bFishing\b(?! rod| net| tool| bait| node| spot| barrel)", "Fishing"],
-    [r"\bMagic\b(?! carpet| weapon)", "Magic"],
+    [r"\bMagic\b(?! carpet| weapon| log| tree)", "Magic"],
     [r"\bMining\b", "Mining"],
     [r"\b(?<!de)Ranged\b(?! weapon)", "Ranged"],
     [r"\bRunecrafting\b", "Runecrafting"],
     [r"\bWoodcutting\b", "Woodcutting"],
     [r"\bPrayer\b(?! point)", "Prayer"],
     [r"\bSlayer\b", "Slayer"],
-    [r"(?<!mossbeak )(?<!mossbreak )\bHunter\b(?! stagbow)", "Hunter"],
+    [r"(?<!mossbeak )(?<!mossbreak )(?<!garou )\bHunter\b(?! stagbow)", "Hunter"],
     "Cape of Accomplishment",
     "Capes of Accomplishment",
 
@@ -89,6 +89,8 @@ PROPER_NOUNS = [
     "Outlook Ruins",
     "Runecrafting Guild",
     "Scorned Wilderness",
+    "Rasthin's Rest",
+    "Rathin's Rest",
     "Silverthorn Keep",
     "Skeklac Kara",
     "Skekven Kara",
@@ -185,6 +187,10 @@ PROPER_NOUNS = [
     # Shops
     "Death's Exchange",
     "Evil Emporium",
+    "Fishy Facade",
+    "Fishy Façade",
+    "Facade's Front",
+    "Façade's Front",
 
     # Quests: https://dragonwilds.runescape.wiki/w/Template:Quests?action=edit
     "First Steps",
@@ -195,6 +201,7 @@ PROPER_NOUNS = [
     "Withering Heights",
     "Black Knight's Fortress",
     "Icthlarin's Little Helper",
+    "Song of the Ancients",
     "Growing Pains",
     "Shrimp Catcher",
     "Restless Ghosts",
@@ -232,6 +239,7 @@ PROPER_NOUNS = [
     "Rag and Bone Garou",
     "The Mirror Cracked",
     "Kuldra's Saga",
+    "Blood Crystal Saga",
     "Beyond the Grave",
     "The Collector Calling",
     "The Rug Pull",
@@ -335,6 +343,7 @@ PROPER_NOUNS = [
     "Swingslash",
     "Skullsplitter",
     "Titan's Wrath",
+    "Kuldra's Wrath",
     [r"(?<!mirror )\bLens\b", "Lens"], # A specific Elder artifact
 
     # List of NPCs: https://dragonwilds.runescape.wiki/w/Non-player_character?action=edit
@@ -388,12 +397,14 @@ PROPER_NOUNS = [
     "Glass Knife",
     "Gothren Actillian",
     "Gregor Volrath",
+    "The Mountain Lion",
     "Haager",
     "Henrietta",
     "Hokistix",
     "Holtz",
     "Ignatius Wormwood",
     [r"\bIsla\b", "Isla"], # Careful, it's short
+    "Lady of Screams",
     "Jenniva Milgrim",
     "Jillian Varden",
     "Kessel",
@@ -432,6 +443,7 @@ PROPER_NOUNS = [
     "Sir Lear",
     "Sir Percival Lateef",
     "Skrexis",
+    "Rat Master",
     "The Cairn",
     [r"\bUlv\b", "Ulv"], # Careful, it's short
     "Vemmeck",
@@ -470,8 +482,8 @@ PROPER_NOUNS = [
     "Alabrais",
     "Moon Sprite Shaman - Anamcara",
     "Anamcara",
-    "Ancamairon - Alcarrid Elder" # For some reason keeps getting lowercased to "elder"
-    "Ancamairon"
+    "Ancamairon", "Alcarrid Elder",
+    "Ancamairon",
     "Beartach - The Merchant",
     "Beartach",
     "Bothar - Outpost Leader",
@@ -535,6 +547,7 @@ PROPER_NOUNS = [
     "High Queen of the Garou",
     "High Queen",
     "Queen Kuldra",
+    "Queenslayer",
     "God Eater",
     "God-Eater",
     "Dragon Queen",
@@ -606,6 +619,8 @@ PROPER_NOUNS = [
     "Morwyn",
     "Ceridwen",
     "The Dweller",
+    "Pescaling",
+    "Morwen",
 
     # Emotes
     "Grab Attention",
@@ -654,7 +669,7 @@ PROPER_NOUNS = [
     # More
     "Peter Michael Davison",
     "Mod Grimm",
-    "Mod Malcolm"
+    "Mod Malcolm",
     "Mod Skips",
     "Mod MiR",
     "Mod North",

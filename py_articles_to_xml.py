@@ -315,6 +315,16 @@ ADDITIONAL_NARROW = """\
         <RegularExpressionOptions>IgnoreCase</RegularExpressionOptions>
       </Replacement>
       <Replacement>
+        <Find>compostable ?= ?\\[?\\[?(Super |Ultra )?Compost Bin\\]?\\]?</Find>
+        <Replace>compostable = [[$1Compost Bin]]</Replace>
+        <Comment />
+        <IsRegex>true</IsRegex>
+        <Enabled>true</Enabled>
+        <Minor>true</Minor>
+        <BeforeOrAfter>false</BeforeOrAfter>
+        <RegularExpressionOptions>IgnoreCase</RegularExpressionOptions>
+      </Replacement>
+      <Replacement>
         <Find>\\{\\{(Disambig(uation)?)\\}\\}</Find>
         <!-- Fake replacement to make this more obvious. Disambiguation list caps should not be lowered. -->
         <Replace>{{$1}} ⚠⚠⚠</Replace>
