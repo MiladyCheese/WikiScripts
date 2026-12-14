@@ -37,7 +37,7 @@ PROPER_NOUNS = [
     [r"\bCooking(?! range| pot| potion)\b", "Cooking"],
     [r"(?<!tree )\bFarming(?! plot| tool)\b", "Farming"],
     [r"(?<!net )(?<!rod )\bFishing\b(?! rod| net| tool| bait| node| spot| barrel)", "Fishing"],
-    [r"\bMagic\b(?! carpet| weapon| log| tree)", "Magic"],
+    [r"\bMagic\b(?! carpet| weapon| log| tree| sapling| shortbow| longbow)", "Magic"],
     [r"\bMining\b", "Mining"],
     [r"\b(?<!de)Ranged\b(?! weapon)", "Ranged"],
     [r"\bRunecrafting\b", "Runecrafting"],
@@ -91,6 +91,11 @@ PROPER_NOUNS = [
     "Scorned Wilderness",
     "Rasthin's Rest",
     "Rathin's Rest",
+    "Dragontail Vines",
+    "Fragments of Ghornfell",
+    "The Shattered Stronghold",
+    "Cataclysm Keep",
+    "Kuldra's Sanctum",
     "Silverthorn Keep",
     "Skeklac Kara",
     "Skekven Kara",
@@ -183,6 +188,7 @@ PROPER_NOUNS = [
     "Alcarrid",
     "Al Kharid",
     "Dark Altar",
+    "Dragon Gate",
 
     # Shops
     "Death's Exchange",
@@ -199,6 +205,7 @@ PROPER_NOUNS = [
     "Rune Mysteries",
     "Dragon Slayer",
     "Withering Heights",
+    "Black Knight Fortress",
     "Black Knight's Fortress",
     "Icthlarin's Little Helper",
     "Song of the Ancients",
@@ -345,6 +352,8 @@ PROPER_NOUNS = [
     "Titan's Wrath",
     "Kuldra's Wrath",
     [r"(?<!mirror )\bLens\b", "Lens"], # A specific Elder artifact
+    "Harmonic Resonator",
+    "Resonator",
 
     # List of NPCs: https://dragonwilds.runescape.wiki/w/Non-player_character?action=edit
     "Atilius Rasmodel",
@@ -548,6 +557,7 @@ PROPER_NOUNS = [
     "High Queen",
     "Queen Kuldra",
     "Queenslayer",
+    "Dragonslayer",
     "God Eater",
     "God-Eater",
     "Dragon Queen",
@@ -621,6 +631,7 @@ PROPER_NOUNS = [
     "The Dweller",
     "Pescaling",
     "Morwen",
+    [r"\bJoe\b", "Joe"],
 
     # Emotes
     "Grab Attention",
@@ -804,6 +815,7 @@ PROPER_NOUNS = [
     "Fine Details",
     "Sacred Geometry",
     "Mighty Oak",
+    "Desert Dweller",
     # Agility: https://dragonwilds.runescape.wiki/w/Template:Agility?action=edit
     "Double Jump",
     "Hopper",
@@ -949,13 +961,14 @@ PROPER_NOUNS = [
     [r"\bBurning\b", "Burning"],
     [r"\bEncumbered\b", "Encumbered"],
     [r"\bFatigue\b", "Fatigue"],
-    [r"(?<!weapon )\bPoison\b(?! ichor| rock| breath| attack)", "Poison"],
+    [r"(?<!weapon )\bPoison\b(?! ichor| rock| breath| attack| arrows| cloud)", "Poison"],
     [r"\bShocked\b", "Shocked"],
     [r"\bSoulscourge\b", "Soulscourge"],
     [r"\bWater Wading\b", "Water Wading"],
     [r"\bWither\b(?! water)", "Wither"],
     [r"\bScorch\b(?! leather)", "Scorch"],
     [r"\bOver Eating\b", "Over Eating"],
+    # "Slow" is too generic
     # [r"\bLifeward\b", "Lifeward"], # No, this is like "health"
 
     # Proper book/lore titles: https://dragonwilds.runescape.wiki/w/Template:Tomes and https://dragonwilds.runescape.wiki/w/Category:Quest_Items
@@ -1139,9 +1152,12 @@ PROPER_NOUNS = [
     "Maximum Effishiency",
     "Amazingly Acrobatic",
     "Regicide",
+    # More:
+    "Doric's Fire Fried Chicken",
 
     # Consoles/tech
     # not Steam, too generic?
+    "Steam Edition",
     "XBOX",
     "Series X",
     [r"\bX and S\b", "X and S"],
@@ -1158,6 +1174,7 @@ PROPER_NOUNS = [
     "Alpha Challenge Cape DLC",
     "Deluxe Edition",
     "Timeless Treasures",
+    "Luminance",
 
     # Acronyms
     [r"\bAoE\b", "AoE"],
@@ -1170,6 +1187,9 @@ PROPER_NOUNS = [
     [r"\bSFX\b", "SFX"],
     [r"\bUI\b", "UI"],
     [r"\bXP\b", "XP"],
+    [r"\bOSRS\b", "OSRS"],
+    [r"\bRS3\b", "RS3"],
+    [r"\bRS4\b", "RS4"],
 
     # Other
     "Soulscourge",
